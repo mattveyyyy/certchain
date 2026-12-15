@@ -1,0 +1,7 @@
+{
+  "name": "CertChain — Реестр сертификатов",
+  "short_name": "CertChain",
+  "description": "Проверка сертификатов по SHA-256",
+  "start_url": "/",
+  "icons": [{ "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
